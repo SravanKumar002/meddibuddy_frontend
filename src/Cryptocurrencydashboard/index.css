@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+  margin: 0;
+  padding: 20px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  margin-top: 10px;
+  border: 2px solid #e5e7eb;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.card-sub {
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.section {
+  background: #fff;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  padding: 12px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.view-more {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #374151;
+}
+
+.view-more:hover {
+  color: #2563eb;
+}
+
+.coin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.coin:hover {
+  background: #f3f4f6;
+}
+
+.coin-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.coin-info img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.coin-price {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.up {
+  color: #16a34a;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+.down {
+  color: #dc2626;
+  font-weight: 600;
+  margin-left: 4px;
+}

@@ -1,0 +1,77 @@
+.trending-container {
+    max-width: 500px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+    background: #fff;
+  }
+  
+  .trending-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .trending-header h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+  }
+  
+  .trending-more {
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #555;
+    transition: color 0.2s;
+  }
+  
+  .trending-more:hover {
+    color: #1d4ed8;
+  }
+  
+  .trending-table-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+  }
+  
+  .trending-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    color: #222;
+    transition: background 0.2s;
+  }
+  
+  .trending-row:hover {
+    background: #f9f9f9;
+  }
+  
+  .coin-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .coin-info img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+  }
+  
+  .coin-rank {
+    font-weight: bold;
+    color: #444;
+  }
+  

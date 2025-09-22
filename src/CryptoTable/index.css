@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  padding: 20px;
+  color: #111827;
+}
+
+.table-container {
+  overflow-x: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.crypto-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.crypto-table thead {
+  background: #f3f4f6;
+  text-align: left;
+}
+
+.crypto-table th,
+.crypto-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.crypto-table th {
+  font-weight: 600;
+  color: #374151;
+}
+
+.crypto-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.coin-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.coin-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.coin-name .name {
+  margin-right: 6px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.coin-name .symbol {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.buy-btn {
+  margin-left: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #34d399;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buy-btn:hover {
+  background: #d1fae5;
+}
+
+.up {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.down {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.neutral {
+  color: #6b7280;
+}
+
+.sparkline {
+  width: 120px;
+  height: 40px;
+}
